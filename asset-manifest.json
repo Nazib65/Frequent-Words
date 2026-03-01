@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Frequent-Words/static/css/main.56a6a87c.css",
+    "main.js": "/Frequent-Words/static/js/main.6f994279.js",
+    "index.html": "/Frequent-Words/index.html",
+    "main.56a6a87c.css.map": "/Frequent-Words/static/css/main.56a6a87c.css.map",
+    "main.6f994279.js.map": "/Frequent-Words/static/js/main.6f994279.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56a6a87c.css",
+    "static/js/main.6f994279.js"
+  ]
+}
